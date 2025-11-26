@@ -1,0 +1,1 @@
+# Tugas_Gis_Palu
